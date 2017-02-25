@@ -11,6 +11,9 @@ http://www.allaboutagile.com/7-key-principles-of-lean-software-development-2/
 2) Ehituskvaliteet:
      *Erinevate ettappide (koodi kirjutamine, testimine ja parandamine) vahel
       oleva aja minimiseerimine
-3)
+3) Teadmiste tekitamine:
+     *Wiki kasutamine
+     *Dokumentatsiooni kasutamine
+     *Teadmiste jagamine
 4)
 5)
