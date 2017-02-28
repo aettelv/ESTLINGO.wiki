@@ -3,8 +3,9 @@
 * Projektiplaani koostamine- Sven
 * Projektiplaani täiendamine ja kinnitamine- Tauri, Aet
 * Projekti protüübi loomine- Aet
-* Prototüübi muutmine ja täiendamine- Tauri, Sven
+* Prototüübi muutmine ja täiendamine- Tauri
 * Taskide loomine- Aet
 * HTML kirjutamine- Sven, Tauri(täpsemalt kirjeldatud taskidena)
 * MySQL kasutamine/seadistamine uurimine- Aet
 * Esialgne andmemudel- Aet
+* 5 lean põhimõtet- Sven
