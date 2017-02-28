@@ -8,4 +8,5 @@
 * HTML kirjutamine- Sven, Tauri(täpsemalt kirjeldatud taskidena)
 * MySQL kasutamine/seadistamine uurimine- Aet
 * Esialgne andmemudel- Aet
+* User story'de loomine- ...
 * 5 lean põhimõtet- Sven
