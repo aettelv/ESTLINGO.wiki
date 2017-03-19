@@ -7,18 +7,24 @@ Esimese iteratsiooni jooksul ei tekkinud meil suuremaid konflikte. Kui konflikti
 Mida peaksime arvestama järgmiste iteratsioonide tegemisel, lähtudes esimesest iteratsioonist:
 
 KEEP:
-*Kommunikatsiooni säilitamine.
+
+* Kommunikatsiooni säilitamine.
 
 MORE:
-*Siiski peame järgnevatel iteratsioonidel tegelema rohkem aja planeerimisega kuna projektile kuluv aeg on sageli piiratud.
-*Veel peaksime rohkem tegelema taskide detailsemaks muutmisega (suurte taskide jagamine väiksemateks, et oleks selgem kust teatud osa tööd alustada ning lõpetada).
+
+* Siiski peame järgnevatel iteratsioonidel tegelema rohkem aja planeerimisega kuna projektile kuluv aeg on sageli piiratud.
+
+* Veel peaksime rohkem tegelema taskide detailsemaks muutmisega (suurte taskide jagamine väiksemateks, et oleks selgem kust teatud osa tööd alustada ning lõpetada).
 
 LESS:
-*Hetkel pole otseselt tegevusi mida peaksime vähem tegema, pigem rohkem.
+
+* Hetkel pole otseselt tegevusi mida peaksime vähem tegema, pigem rohkem.
 
 START:
-*Kuna hetkel pole me veel projekti jaoks koos_tööd teinud siis projekti mahu kasvades peaksime vahel saama kokku raamatukogus või mujal koolimajas.
+
+* Kuna hetkel pole me veel projekti jaoks koos_tööd teinud siis projekti mahu kasvades peaksime vahel saama kokku raamatukogus või mujal koolimajas.
 
 STOP:
-*Peaksime lõpetama suurte ja mahukate taskide loomise.
+
+* Peaksime lõpetama suurte ja mahukate taskide loomise.
 
