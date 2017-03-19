@@ -1,8 +1,8 @@
 LOENGUST:
-Meie meeskond on kohanemise ja koostöö faasi vahel.
-Esimese iteratsiooniga jäi esimestel nädalatel ebaselgeks vahendid millega ja kuidas projekti koostada.
-Esimese iteratsiooniga täitsime selle, mis olime endile eesmärgiks seadnud.
-Esimese iteratsiooni jooksul ei tekkinud meil suuremaid konflikte. Kui konfliktid peaksid tekkima tegeleme sellega koheselt.
+`Meie meeskond on kohanemise ja koostöö faasi vahel.`
+`Esimese iteratsiooniga jäi esimestel nädalatel ebaselgeks vahendid millega ja kuidas projekti koostada.`
+`Esimese iteratsiooniga täitsime selle, mis olime endile eesmärgiks seadnud.`
+`Esimese iteratsiooni jooksul ei tekkinud meil suuremaid konflikte. Kui konfliktid peaksid tekkima tegeleme sellega koheselt.`
 
 Mida peaksime arvestama järgmiste iteratsioonide tegemisel, lähtudes esimesest iteratsioonist:
 
