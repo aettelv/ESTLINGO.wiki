@@ -17,5 +17,5 @@ START:
 * Seni oleme kogu tööd teinud üle interneti. Ehk peaks sellise kokkusaamise planeerima, kus kõik on füüsiliselt kohal?
 
 STOP:
-* Hetkel oleme suurema osa projektist loonud otse master branchi kuna kõik on projekti teinud eri aegadel.
+* Hetkel oleme suurema osa projektist loonud otse master branchi kuna kõik meeskonnaliikmed on projektiga tegelenud eri aegadel.
 
