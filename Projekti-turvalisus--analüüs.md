@@ -1,5 +1,5 @@
 **SQL injection**
-Kuna meie rakenduses hetkel kasutajaandmeid ei kuva, siis pole ka väga suurt turvariski, mis puudutab sql injection´it.
+Kuna meie rakenduses hetkel küsitakse kasutajalt andmeid vähe, siis pole ka väga suurt turvariski, mis puudutab sql injection´it.
 Hiljem tuleb kasutajaandmete kuvamisel sellega arvestada ja muuta andmete kuvamine turvaliseks.
 
 **Error messages**
