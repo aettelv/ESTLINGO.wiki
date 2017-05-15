@@ -1,1 +1,1 @@
-![Teise iteratsiooni burn-down chart](https://drive.google.com/file/d/0B0TGJMhfSniMMjMyc19fQXh5TWc/view?usp=sharing)
+![Teise iteratsiooni burn-down chart](https://lh6.googleusercontent.com/NHGRd5BDtzYZ5rvEC3W4MhyhszZ5FPSrfVbgzqDdQdXYn4VlhIUJybkyMU0uZzgKYZnL40pIR2879fg=w1920-h925)
