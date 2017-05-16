@@ -34,11 +34,11 @@
 
 ### 3. Iteratsioon – Kasutaja tulemuste säilitamine,  lisafunktsioonide realiseerimine (tähtaeg 16. nädal)
 
-1 Kasutaja tulemuste (levelid, punktid) salvestamine ning säilitamine andmebaasis/serveris
+1 Kasutaja tulemuste (punktid) salvestamine ning säilitamine andmebaasis/serveris
 
 2 Kasutaja näeb oma tulemusi ning läbitud mänge
 
 3 Lisafunktsoonide realiseerimine
 
-* Tasemesüsteemide loomine (level-up’s)
+* Võimalusel tasemesüsteemide loomine (level-up’s)
 * Võimalusel rohkemate õppemängude loomine
